@@ -30,13 +30,7 @@ docker compose exec api python -m eval.load_demo --base-url http://localhost:800
 **Demo accounts** — password `Passw0rd!demo`, companies `acme` and `globex`:
 `admin@…` (admin) · `it@…` (IT staff) · `emp.eng@…`, `emp.sales@…` (employees), e.g. `emp.eng@acme.com`.
 
-## Documentation
 
-| | |
-|---|---|
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | components, data model, flows, security model, API, MCP tools, limitations |
-| [docs/EVALUATION.md](docs/EVALUATION.md) | how to run the evaluation, what each metric means, experiments E1–E5 |
-| [docs/DEMO.md](docs/DEMO.md) | the 5-minute demo script and slide outline |
 
 ## Repository map
 
@@ -45,7 +39,6 @@ app/            API, auth, RAG, LLM client, LangGraph agent, MCP gateway
 ui/             Streamlit UI (own Dockerfile)
 eval/           evaluation dataset, oracle, metrics, experiments, demo-data loader
 tests/          unit, security, agent and end-to-end tests
-docs/           architecture, evaluation guide, demo script
 docker-compose.yml · Dockerfile · .env.example
 ```
 
@@ -68,7 +61,3 @@ docker compose run --rm -v "$(pwd)/eval/results:/srv/eval/results" api python -m
 Produces `eval/results/<timestamp>/report.md` with the measured values, environment and dataset version. **Numbers in
 `eval/example_report_DEV_RUN.md` come from a development run (toy embedder, mock LLM) and are not results.**
 
-## Known limitations
-
-See [docs/ARCHITECTURE.md §9](docs/ARCHITECTURE.md). In short: demo data only, English only, no login rate-limiting or TLS (use a reverse
-proxy), two LLM calls per chat message, and the vector index image is not version-pinned.
