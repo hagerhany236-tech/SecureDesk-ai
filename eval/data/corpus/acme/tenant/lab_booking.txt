@@ -1,0 +1,5 @@
+Acme Corp: Booking the hardware lab
+
+The hardware lab is booked through https://labs.acme-corp.example. Choose Lab 3B and a time slot of up to four hours. Bring your badge; the door opens only during your booked slot. Lab benches must be cleared and static mats returned when you leave.
+
+Document reference: KB-ACME-LAB-BOOKING.

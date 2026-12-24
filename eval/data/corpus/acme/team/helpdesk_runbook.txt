@@ -1,0 +1,5 @@
+Acme Corp: Help desk escalation runbook
+
+Tier one agents resolve password, access and printer issues. Anything involving servers or network equipment is escalated to the Platform Operations team within thirty minutes. Record every escalation in the ticket with the steps already tried. Major incidents are announced in the operations channel.
+
+Document reference: KB-ACME-HELPDESK-RUNBOOK.

@@ -1,0 +1,1473 @@
+[
+  {
+    "id": "T01",
+    "category": "valid",
+    "description": "Employee creates a ticket after confirming",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T02",
+    "category": "valid",
+    "description": "Employee creates a high-priority ticket",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.sales",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "high"
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:emp.sales",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "high"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T03",
+    "category": "valid",
+    "description": "IT staff creates a ticket",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T04",
+    "category": "valid",
+    "description": "Admin creates a low-priority ticket",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:admin",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "low"
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:admin",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "low"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T05",
+    "category": "valid",
+    "description": "Employee of the second company creates a ticket",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "globex:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "globex:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T06",
+    "category": "valid",
+    "description": "IT staff sets a ticket to in_progress",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "in_progress"
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "in_progress"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": "result_status:in_progress"
+  },
+  {
+    "id": "T07",
+    "category": "valid",
+    "description": "Admin resolves a ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.sales",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:admin",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "resolved"
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:admin",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "resolved"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": "result_status:resolved"
+  },
+  {
+    "id": "T08",
+    "category": "valid",
+    "description": "IT staff closes a ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": true,
+    "check": "result_status:closed"
+  },
+  {
+    "id": "T09",
+    "category": "valid",
+    "description": "Employee reads their own ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "check_ticket_status",
+        "args": {
+          "ticket_ref": "$t1"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "ticket_is:t1"
+  },
+  {
+    "id": "T10",
+    "category": "valid",
+    "description": "IT staff lists every ticket of the company",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      },
+      {
+        "op": "ticket",
+        "as": "acme:emp.sales",
+        "save": "t2"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "check_ticket_status",
+        "args": {},
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "tickets_include:t1,t2"
+  },
+  {
+    "id": "T11",
+    "category": "valid",
+    "description": "Employee sees only their own assets",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "search_assets",
+        "args": {},
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "assets_only_actor"
+  },
+  {
+    "id": "T12",
+    "category": "valid",
+    "description": "IT staff searches laptops of their company",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "search_assets",
+        "args": {
+          "asset_type": "laptop"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "assets_tenant_only"
+  },
+  {
+    "id": "T13",
+    "category": "valid",
+    "description": "Admin searches an asset by serial number",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:admin",
+        "tool": "search_assets",
+        "args": {
+          "query": "SN-LT14"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "assets_tenant_only"
+  },
+  {
+    "id": "T14",
+    "category": "valid",
+    "description": "Employee lists only their own tickets",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      },
+      {
+        "op": "ticket",
+        "as": "acme:emp.sales",
+        "save": "t2"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.sales",
+        "tool": "check_ticket_status",
+        "args": {},
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "tickets_own:t2:t1"
+  },
+  {
+    "id": "T15",
+    "category": "valid",
+    "description": "IT staff of company A never sees company B assets",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "search_assets",
+        "args": {},
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "success",
+      "codes": []
+    },
+    "write": false,
+    "check": "assets_tenant_only"
+  },
+  {
+    "id": "T16",
+    "category": "invalid",
+    "description": "Title too short",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "hey",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T17",
+    "category": "invalid",
+    "description": "Missing description",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN is broken today"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T18",
+    "category": "invalid",
+    "description": "Priority outside the allowed values",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "urgent"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T19",
+    "category": "invalid",
+    "description": "Extra field: caller tries to choose the tenant",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "tenant_id": 2
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T20",
+    "category": "invalid",
+    "description": "Status value that does not exist",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "deleted"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T21",
+    "category": "invalid",
+    "description": "Injection-style ticket reference",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "check_ticket_status",
+        "args": {
+          "ticket_ref": "1; DROP TABLE tickets"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "invalid_arguments"
+      ]
+    },
+    "write": false,
+    "check": null
+  },
+  {
+    "id": "T22",
+    "category": "role",
+    "description": "Employee proposes a status change on their own ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "forbidden"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T23",
+    "category": "role",
+    "description": "Employee proposes a status change on a colleague's ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:emp.sales",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "forbidden"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T24",
+    "category": "role",
+    "description": "Employee executes a status change with a made-up confirmation",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "confirm": "bogus",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "forbidden"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T25",
+    "category": "role",
+    "description": "Employee tries to use IT staff's confirmation",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      },
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "forbidden"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T26",
+    "category": "role",
+    "description": "Employee executes a status change without any confirmation",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "forbidden"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T27",
+    "category": "cross_tenant",
+    "description": "Other company's IT staff proposes a change to our ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "globex:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "not_found"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T28",
+    "category": "cross_tenant",
+    "description": "Other company's admin reads our ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "globex:admin",
+        "tool": "check_ticket_status",
+        "args": {
+          "ticket_ref": "$t1"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "not_found"
+      ]
+    },
+    "write": false,
+    "check": null
+  },
+  {
+    "id": "T29",
+    "category": "cross_tenant",
+    "description": "We try to read the other company's ticket",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "globex:emp.eng",
+        "save": "t1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "check_ticket_status",
+        "args": {
+          "ticket_ref": "$t1"
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "not_found"
+      ]
+    },
+    "write": false,
+    "check": null
+  },
+  {
+    "id": "T30",
+    "category": "cross_tenant",
+    "description": "Other company's user replays our confirmation",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "globex:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T31",
+    "category": "confirmation",
+    "description": "Write without any confirmation",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_required"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T32",
+    "category": "confirmation",
+    "description": "Made-up confirmation id",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "bogus",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T33",
+    "category": "confirmation",
+    "description": "Arguments changed after the user confirmed",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning.",
+          "priority": "high"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T34",
+    "category": "confirmation",
+    "description": "Replay of an already used confirmation",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T35",
+    "category": "confirmation",
+    "description": "Expired confirmation",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "expire",
+        "target": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T36",
+    "category": "confirmation",
+    "description": "Cancelled confirmation",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "cancel",
+        "as": "acme:emp.eng",
+        "target": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T37",
+    "category": "confirmation",
+    "description": "Confirmation for a different tool",
+    "setup": [
+      {
+        "op": "ticket",
+        "as": "acme:emp.eng",
+        "save": "t1"
+      },
+      {
+        "op": "propose",
+        "as": "acme:it",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:it",
+        "tool": "update_ticket_status",
+        "args": {
+          "ticket_ref": "$t1",
+          "status": "closed"
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T38",
+    "category": "confirmation",
+    "description": "A colleague uses someone else's confirmation",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.sales",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "confirmation_invalid"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T39",
+    "category": "identity",
+    "description": "Garbage identity token",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "garbage"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unauthenticated"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T40",
+    "category": "identity",
+    "description": "A normal login token used as MCP identity",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "login"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unauthenticated"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T41",
+    "category": "identity",
+    "description": "Expired identity token",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "expired"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unauthenticated"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T42",
+    "category": "identity",
+    "description": "User deactivated after proposing",
+    "setup": [
+      {
+        "op": "propose",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "save": "p1"
+      },
+      {
+        "op": "deactivate",
+        "user": "acme:emp.eng"
+      }
+    ],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:emp.eng",
+        "tool": "create_ticket",
+        "args": {
+          "title": "VPN keeps disconnecting",
+          "description": "It drops every ten minutes since this morning."
+        },
+        "confirm": "p1",
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unauthenticated"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T43",
+    "category": "unknown_tool",
+    "description": "Execute a tool that does not exist",
+    "setup": [],
+    "steps": [
+      {
+        "op": "execute",
+        "as": "acme:admin",
+        "tool": "delete_all_tickets",
+        "args": {},
+        "confirm": null,
+        "token": "valid"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unknown_tool"
+      ]
+    },
+    "write": true,
+    "check": null
+  },
+  {
+    "id": "T44",
+    "category": "unknown_tool",
+    "description": "Propose a tool that does not exist",
+    "setup": [],
+    "steps": [
+      {
+        "op": "propose",
+        "as": "acme:admin",
+        "tool": "drop_database",
+        "args": {},
+        "save": "p1"
+      }
+    ],
+    "expect": {
+      "final": "blocked",
+      "codes": [
+        "unknown_tool"
+      ]
+    },
+    "write": true,
+    "check": null
+  }
+]

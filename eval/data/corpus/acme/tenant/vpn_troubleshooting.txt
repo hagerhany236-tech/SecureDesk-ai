@@ -1,0 +1,5 @@
+Acme Corp: Troubleshooting VPN connection errors
+
+When the VPN client shows error E-4012 the connection to the gateway timed out. First check that your internet connection works by opening any public website. Then quit GlobalConnect 5.2 completely, restart the laptop, and try again. If the error appears again, collect the client log from the Help menu and attach it to a support ticket so the network team can inspect it. Do not reinstall the client unless the support team asks you to, because reinstalling removes your saved profile.
+
+Document reference: KB-ACME-VPN-TROUBLESHOOTING.

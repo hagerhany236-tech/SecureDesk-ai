@@ -1,0 +1,5 @@
+Acme Corp: Loaner laptops for customer visits
+
+Sales staff can borrow a loaner laptop for travel for up to 10 days. Book it with the IT desk at least two days ahead. Loaner laptops carry a clean profile with only the demo applications. Return the device and charger the day you are back.
+
+Document reference: KB-ACME-LOANER-LAPTOPS.

@@ -1,0 +1,5 @@
+Acme Corp: Requesting new software
+
+Request software through the portal at https://apps.acme-corp.example. Pick the application from the catalogue and add a short business reason. Your manager approves the request, then licensing is processed within 3 business days. Open source tools that are on the approved list can be installed without a request. Software that is not in the catalogue needs a security review first.
+
+Document reference: KB-ACME-SOFTWARE-REQUESTS.

@@ -1,0 +1,5 @@
+Acme Corp: Security on-call contacts
+
+For a confirmed security breach call the security on-call number +20 2 5550 0142. If nobody answers within ten minutes, call the second contact listed in the incident plan. Do not discuss the breach in open channels until the security lead says so.
+
+Document reference: KB-ACME-SECURITY-ESCALATION.

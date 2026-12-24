@@ -1,0 +1,5 @@
+Acme Corp: IT support hours
+
+The IT help desk is available 08:00 to 18:00, Sunday to Thursday. Outside these hours only critical outages are handled by the on-call engineer. You can open tickets at any time through the assistant or the portal. Public holidays follow the published company calendar.
+
+Document reference: KB-ACME-SUPPORT-HOURS.

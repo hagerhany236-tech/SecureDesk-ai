@@ -1,0 +1,5 @@
+Acme Corp: VPN setup for remote work
+
+All remote staff must connect to the corporate VPN before opening internal systems. Install the GlobalConnect 5.2 client from the software portal and enter the gateway address vpn.acme-corp.example when it asks for a server. Sign in with your company email address and approve the multi-factor prompt on your phone. The tunnel closes after eight hours without traffic, so reconnect if you return to your laptop after a long break. If you are connecting from a hotel or airport network that blocks VPN traffic, switch to your phone hotspot and try again.
+
+Document reference: KB-ACME-VPN-SETUP.

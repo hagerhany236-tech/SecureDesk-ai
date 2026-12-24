@@ -1,0 +1,5 @@
+Acme Corp: Office Wi-Fi access
+
+Employees connect to the ACME-Staff network using their company credentials; no separate Wi-Fi password is needed. Visitors must use the ACME-Guest network, which gives internet access only and expires after one day. Personal devices are not allowed on the staff network. If your laptop cannot see the staff network, forget the network in your settings and connect again.
+
+Document reference: KB-ACME-WIFI-ACCESS.

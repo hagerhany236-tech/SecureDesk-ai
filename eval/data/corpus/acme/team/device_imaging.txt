@@ -1,0 +1,5 @@
+Acme Corp: Imaging new laptops
+
+New laptops are imaged from the server img.acme-corp.example over a wired connection. Select the profile matching the employee's department and wait for the enrollment step to finish before handing over the device. Keep the imaging log with the asset record for audit.
+
+Document reference: KB-ACME-DEVICE-IMAGING.

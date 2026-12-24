@@ -1,0 +1,5 @@
+Acme Corp: Resetting a user's multi-factor enrollment
+
+Before resetting a user's multi-factor enrollment, verify their identity with two identity checks. Never reset enrollment based on an email request alone. After the reset, ask the user to enroll again immediately and record the reset in the ticket.
+
+Document reference: KB-ACME-MFA-RESET.

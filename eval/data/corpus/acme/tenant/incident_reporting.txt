@@ -1,0 +1,5 @@
+Acme Corp: Reporting a security incident
+
+Report anything suspicious immediately, including lost credentials, unexpected pop-ups and unusual account activity. Email security@acme-corp.example with a short description and the time it happened, and do not delete anything. The security team replies within one hour during support hours. You will not be blamed for reporting in good faith.
+
+Document reference: KB-ACME-INCIDENT-REPORTING.

@@ -1,0 +1,5 @@
+Acme Corp: Adding a network printer
+
+Shared printers are available on every floor. On a managed laptop open Settings, choose Printers, and add the queue named PRINT-ACME-FL2. Release your job at the printer by tapping your badge on the reader. Jobs that are not released within twenty-four hours are deleted. Colour printing requires manager approval and is charged to your cost center.
+
+Document reference: KB-ACME-PRINTER-SETUP.

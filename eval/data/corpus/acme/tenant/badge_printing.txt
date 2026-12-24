@@ -1,0 +1,5 @@
+Acme Corp: Printing visitor badges
+
+Reception prints visitor badges on BADGE-ACME-01. Register the visitor before arrival so the badge is ready. Badges are valid for one day and must be returned at the front desk.
+
+Document reference: KB-ACME-BADGE-PRINTING.

@@ -1,0 +1,5 @@
+Acme Corp: Root password rotation
+
+Root and service account passwords are rotated every 90 days. The current secrets are stored in the vault at secret/acme/root. Rotation is performed by two administrators together and recorded in the audit log. Never write root passwords in tickets or chat.
+
+Document reference: KB-ACME-ROOT-ROTATION.

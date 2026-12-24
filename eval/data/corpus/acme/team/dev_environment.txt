@@ -1,0 +1,5 @@
+Acme Corp: Setting up the development environment
+
+Engineers clone repositories from git.acme-corp.example using an SSH key registered in the developer portal. Install the standard toolchain with the setup script from the onboarding repository. Local databases run in containers; never copy production data to a laptop. Run the full test suite before opening a merge request.
+
+Document reference: KB-ACME-DEV-ENVIRONMENT.

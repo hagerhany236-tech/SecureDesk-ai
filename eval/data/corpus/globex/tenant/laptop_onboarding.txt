@@ -1,0 +1,5 @@
+Globex Industries: Getting your laptop on your first day
+
+New hires collect their laptop on the first morning from the service counter in building B. Bring a photo ID; the IT team will hand over the laptop, charger and a security cable. The laptop is already enrolled in device management and has disk encryption turned on. You will sign the acceptable use policy on the first login. Do not install a different operating system on the device.
+
+Document reference: KB-GLOBEX-LAPTOP-ONBOARDING.

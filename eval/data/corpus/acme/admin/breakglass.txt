@@ -1,0 +1,5 @@
+Acme Corp: Break-glass accounts
+
+The company keeps 2 break-glass accounts for emergencies when normal sign-in is unavailable. Their credentials are sealed and any use triggers an immediate alert to the security team. After each use the password is changed and the event reviewed within one working day.
+
+Document reference: KB-ACME-BREAKGLASS.

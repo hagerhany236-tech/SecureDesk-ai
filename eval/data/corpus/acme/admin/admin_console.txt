@@ -1,0 +1,5 @@
+Acme Corp: Admin console access
+
+The administration console is at https://admin.acme-corp.example and is reachable only from the VPN. Administrators use a separate admin account protected by a hardware key. Console sessions end after thirty minutes of inactivity.
+
+Document reference: KB-ACME-ADMIN-CONSOLE.

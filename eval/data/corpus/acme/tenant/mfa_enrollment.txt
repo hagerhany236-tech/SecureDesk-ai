@@ -1,0 +1,5 @@
+Acme Corp: Enrolling in multi-factor authentication
+
+Every employee must enroll in multi-factor authentication during their first week. Install Microsoft Authenticator on your phone, then open the security page of your account and scan the QR code. Keep the recovery codes in a safe place; they are shown only once. If you replace your phone, ask the IT team to reset your enrollment before you wipe the old device.
+
+Document reference: KB-ACME-MFA-ENROLLMENT.

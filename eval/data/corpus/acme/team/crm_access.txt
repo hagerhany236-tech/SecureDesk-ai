@@ -1,0 +1,5 @@
+Acme Corp: Using the CRM
+
+Sales staff log in to the CRM at https://crm.acme-corp.example with single sign-on. Every customer call must be logged within one day. Customer lists may be exported only by team leads, and exports are recorded. Do not store customer contact details in personal spreadsheets.
+
+Document reference: KB-ACME-CRM-ACCESS.

@@ -1,0 +1,5 @@
+Globex Industries: Dock and yard wireless network
+
+The loading docks and yard use the separate GLOBEX-DOCK network. Access points are mounted on the dock canopies and the signal can drop behind stacked pallets. If a handheld loses connection, move to a clear spot and wait ten seconds before asking for help.
+
+Document reference: KB-GLOBEX-DOCK-WIFI.

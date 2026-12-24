@@ -1,0 +1,5 @@
+Acme Corp: CAD license server
+
+Engineers and designers open the CAD application and enter the license server cad-lic.acme-corp.example on first launch. The company owns 25 concurrent seats. If all seats are in use, the application shows a queue message; close unused sessions before you ask for more seats.
+
+Document reference: KB-ACME-CAD-LICENSE.

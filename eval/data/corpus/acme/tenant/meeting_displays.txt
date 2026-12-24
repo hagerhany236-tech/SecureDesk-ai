@@ -1,0 +1,5 @@
+Acme Corp: Meeting room displays
+
+Meeting room screens use ClickShare Hub for wireless presenting. If the screen asks for a code, enter 7741. The code changes when the room system is rebooted by the facilities team.
+
+Document reference: KB-ACME-MEETING-DISPLAYS.

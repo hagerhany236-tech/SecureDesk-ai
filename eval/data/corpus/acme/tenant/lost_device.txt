@@ -1,0 +1,5 @@
+Acme Corp: Lost or stolen devices
+
+If a laptop or phone is lost or stolen, call extension 4400 on the internal phone system straight away, at any hour. The IT team will lock the device remotely and revoke its sessions. File a police report if the device was stolen and attach the report number to your ticket. A replacement is issued after the incident is reviewed.
+
+Document reference: KB-ACME-LOST-DEVICE.

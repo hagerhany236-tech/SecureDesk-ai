@@ -1,0 +1,5 @@
+Globex Industries: Pairing warehouse barcode scanners
+
+Handheld scanners are the ZebraTC-52 model. To pair a new scanner, open the settings menu, scan the pairing code from the dock wall chart, and enter the site code SITE-GLB-4471. Scanners that stay off the charger for more than a week need a firmware check.
+
+Document reference: KB-GLOBEX-WAREHOUSE-SCANNERS.

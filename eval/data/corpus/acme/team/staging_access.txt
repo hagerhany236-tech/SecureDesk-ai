@@ -1,0 +1,5 @@
+Acme Corp: Accessing the staging environment
+
+Staging is reachable only through the VPN and requires membership of the VPN-STAGING-ACME group. Ask your team lead to request membership; approval usually takes one working day. Staging data is synthetic and may be reset on Sundays without warning.
+
+Document reference: KB-ACME-STAGING-ACCESS.

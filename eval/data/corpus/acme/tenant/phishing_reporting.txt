@@ -1,0 +1,5 @@
+Acme Corp: Reporting phishing emails
+
+If an email looks like phishing, do not click links or open attachments. Use the Report Phish button in your mail client to send it to the security team and remove it from your inbox. If you already clicked a link or entered a password, change your password and tell the security team immediately. Simulated phishing tests run every quarter.
+
+Document reference: KB-ACME-PHISHING-REPORTING.

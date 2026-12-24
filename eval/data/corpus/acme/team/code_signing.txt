@@ -1,0 +1,5 @@
+Acme Corp: Code signing keys
+
+Release builds are signed with a key that never leaves the hardware security module in rack R12. Developers request a signature through the release pipeline instead of handling the key. Access to the signing system is reviewed every quarter and removed for anyone who has changed teams.
+
+Document reference: KB-ACME-CODE-SIGNING.

@@ -1,0 +1,5 @@
+Acme Corp: Ticket priorities and response times
+
+Tickets are classified as low, medium or high priority. A high priority ticket means a work-stopping problem for you or a group of colleagues and receives a first response within 2 hours. Medium tickets are answered the same day and low priority requests within three working days. Choose the priority honestly; the team may change it after review.
+
+Document reference: KB-ACME-TICKET-PRIORITIES.

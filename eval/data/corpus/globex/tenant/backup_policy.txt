@@ -1,0 +1,5 @@
+Globex Industries: Backups and file recovery
+
+Files stored on the shared drive are backed up every night and kept for 60 days. Files stored only on your laptop are not backed up, so save important work to the shared drive. To restore a deleted file, open a ticket with the folder name and the approximate deletion date. Restores are usually completed within one working day.
+
+Document reference: KB-GLOBEX-BACKUP-POLICY.

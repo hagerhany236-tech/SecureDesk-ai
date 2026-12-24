@@ -1,0 +1,5 @@
+Acme Corp: Remote work policy
+
+Employees may work remotely up to 3 days per week, agreed with their manager. Remote work requires a working VPN connection and a private place to take calls. Company laptops must not be left in cars or checked in as luggage. Employees who work from another country must tell HR in advance because of tax and security rules.
+
+Document reference: KB-ACME-REMOTE-WORK-POLICY.

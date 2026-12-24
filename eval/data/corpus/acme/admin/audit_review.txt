@@ -1,0 +1,5 @@
+Acme Corp: Reviewing the audit log
+
+Administrators review the audit log every Monday. Look for repeated denied actions, logins from unusual locations and ticket status changes made outside support hours. Findings are recorded and the log itself cannot be edited or deleted.
+
+Document reference: KB-ACME-AUDIT-REVIEW.

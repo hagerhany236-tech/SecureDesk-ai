@@ -1,0 +1,5 @@
+Globex Industries: Setting up company email on your phone
+
+To read company email on a phone, add a new account of type Exchange and enter your company address. When asked for the server, type outlook.globex-corp.example. Your phone must have a screen lock and device encryption turned on, otherwise the account will be removed automatically. Calendar and contacts synchronise every fifteen minutes.
+
+Document reference: KB-GLOBEX-EMAIL-SETUP.
